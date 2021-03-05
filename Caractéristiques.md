@@ -1,3 +1,4 @@
+## Systèmes de bord
 ![Caractéristiques](https://i.imgur.com/GPKdYkC.png)
 
 Les caractéristiques des vaisseaux utilisent les mêmes abréviations que les personnages, mais représentent des notions différentes. Pour chacune, la fiche comporte un bouton pour faire un jet, et des attributs stockant la valeur, les modificateurs de base et de test (base assortie de bonus/malus)
@@ -19,6 +20,8 @@ La case PE comporte un bouton permettant de lancer un jet de répartition d'éne
 
 Il s'agit d'un jet de CHA (communications systèmes) éventuellement assorti du mod d'INT du personnage occupant le poste de la salle des ordinateurs (ORD) et de son niveau dans la Voie de l'Electronique. Les deux seuils de difficultés indiqués dans le chat correspondent aux deux cas de figures possibles (1 - tous les points répartis viennent de la réserve, 2 - un des points était déjà alloué à un autre système et doit être redirigé).
 
+## Postes et combat
+
 ![Tir et postes](https://i.imgur.com/CugT1t9.png)
 
 La section Combat permet de renseigner un certain nombre d'informations concernant les capacités de tir du vaisseau, les postes de combat occupés ainsi que son Initiative.
@@ -36,4 +39,43 @@ Pour un fonctionnement optimal de la fiche, les noms des personnages occupant ch
 
 Le score d'Initiative du vaisseau est déterminé par son score de DEX (manoeuvrabilité) éventuellement assorti de bonus (dont des Points d'Energie alloués depuis la réserve), ainsi que par la valeur de DEX du pilote. Cette valeur doit avoir été renseignée manuellement sur l'onglet [[Configuration|Configuration]].
 
-**IMPORTANT** : Si le poste de pilotage n'est pas occupé (case non cochée et/ou nom du pilote non indiqué), les scores d'Initiative et de DEFense (Rapidité) sont mis à 0.
+**IMPORTANT** : Si le poste de pilotage n'est pas occupé (case non cochée et/ou nom du pilote non indiqué), le score d'Initiative est mis à 0.
+
+## Structure
+
+![Structure](https://i.imgur.com/B0uwyP3.png)
+
+En fonction du niveau du vaisseau et du Dé de Structure (@{DV}) sélectionné, les points de structure MAX (@{PV_max}) et courants (@{PV}) sont automatiquement calculés. 
+
+La Réduction de DM des écrans déflecteurs (@{RD}) doit être indiquée, et si un Point d'Energie leur est alloué, la Réduction de DM effective (@{RDE}) est déterminée.
+
+## Défenses
+
+![DEFenses](https://i.imgur.com/Lp0hEQG.png)
+
+Les deux scores de Défense du vaisseau (Rapidité @{DEFRAP}, et Solidité @{DEFSOL}) sont calculées en fonction des caractéristiques du vaisseau et de l'occupation ou pas des postes de combat.
+
+**IMPORTANT** : Si le poste de pilotage n'est pas occupé (case non cochée et/ou nom du pilote non indiqué), le score de Défense (Rapidité) est mis à 0.
+
+## Attaques
+
+![Attaques](https://i.imgur.com/j3rGuUE.png)
+
+Les différents types d'armement du vaisseau doit être insérés dans la liste répétable des attaques (@{repeating_armesv_$N_xxx}). 
+
+Pour chaque attaque, on trouve 
+* Un bouton permettant de faire le jet d'attaque (%{repeating_armesv_$N_vatk})
+* Le nom de l'arme (@{armenom}), qu'il peut être utile de préfixer par son arc de tir (AV, AR, TO)
+* Une case à cocher (@{armeatt}) permettant d'indiquer si un jet d'attaque doit être réalisé
+* Un champ de sélection du score d'attaque (@{armeatk}) à utiliser (toujours à distance)
+* Un champ pour indiquer un éventuel bonus à l'attaque (@{armeatkdiv})
+* Un champ pour indiquer le seuil de succès critique (@{armecrit}) au-delà duquel les dommages sont doublés
+* Une case à cocher (@{armedmg}) permettant d'indiquer si un jet de dommages doit être réalisé
+* Des champs pour indiquer le nombre de dés de dommages (@{armedmnbde)), leur type (@{armedmde)), l'éventuel bonus de caractéristique pour les armes énergétiques (@{armedmcar}) et un éventuel bonus supplémentaire (@{armedmdiv})
+* Un champ permettant d'indiquer des effets spéciaux de l'attaque ou des informations à ne pas oublier (@{armespec})
+
+La seconde ligne d'attaque qui apparait en cliquant sur l'engrenage à l'extrémité droite de la première ligne comporte des champs additionnels
+* Un champ permettant d'indiquer le nom d'une attaque spéciale (@{armejetn}). Ex: Fleur de la mort
+* Un champ de sélection du type d'attaque spéciale (@{armejetd}) : N pour un jet normal (1d20), R pour un jet risqué (1d12) ou E pour un jet expert (meilleur de deux d20).
+* Un champ pour indiquer le seuil sous lequel l'attaque provoque un incident de tir (@{armeinct})
+* Des champs pour indiquer si l'arme est maniée par un canonnier (@{aremcan_oqp}), le nom du canonnier (@{armecan_nom}) et son rang dans la Voie des armes lourdes (@{armecan_bonus})
