@@ -8,3 +8,6 @@ Les informations situées dans l'entête de la fiche de vaisseau sont à caract�
 * Origine : Pavillon du vaisseau (@{RACE})
 * Niveau : Indice de perfectionnement du vaisseau (@{NIVEAU}) : 1 à 6
 
+Les données utiles au jeu et aux phases de combat spatial sont rassemblées sur l'onglet [[Caractéristiques|Caractéristiques]].
+
+
