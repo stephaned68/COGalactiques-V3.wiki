@@ -14,6 +14,7 @@ La colonne PE correspond aux Points d'Energie qui peuvent être prélevés de la
 Il n'est pas possible de dépasser le nombre de PE maximum (@{PEV_max}) qui est calculé en ajoutant le niveau du vaisseau, son mod de FOR de base, et d'éventuels bonus divers (à entrer sur l'onglet [[Configuration|Configuration]]).
 
 La case PE comporte un bouton permettant de lancer un jet de répartition d'énergie (%{jet_pe}) à la première phase d'un tour de combat spatial.
+
 ![Répartition d'énergie](https://i.imgur.com/yWSNLkJ.png)
 
 Il s'agit d'un jet de CHA (communications systèmes) éventuellement assorti du mod d'INT du personnage occupant le poste de la salle des ordinateurs (ORD) et de son niveau dans la Voie de l'Electronique. Les deux seuils de difficultés indiqués dans le chat correspondent aux deux cas de figures possibles (1 - tous les points répartis viennent de la réserve, 2 - un des points était déjà alloué à un autre système et doit être redirigé).
