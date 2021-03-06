@@ -1,6 +1,6 @@
 ## Configuration
 
-![Configuration](https://i.imgur.com/uj5gmdD.png)
+![Configuration](https://i.imgur.com/LB71mSP.png)
 
 Cet onglet permet de configurer deux paramètres : 
 * Les jets du vaisseau sont-ils publics dans le chat ou cachés et visibles uniquement du MJ
