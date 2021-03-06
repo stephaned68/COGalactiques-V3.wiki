@@ -1,5 +1,5 @@
 ## Systèmes de bord
-![Caractéristiques](https://i.imgur.com/GPKdYkC.png)
+![Caractéristiques](https://i.imgur.com/EPC1wP2.png)
 
 Les caractéristiques des vaisseaux utilisent les mêmes abréviations que les personnages, mais représentent des notions différentes. Pour chacune, la fiche comporte un bouton pour faire un jet, et des attributs stockant la valeur, les modificateurs de base et de test (base assortie de bonus/malus)
 
@@ -12,7 +12,7 @@ Les caractéristiques des vaisseaux utilisent les mêmes abréviations que les p
 
 La colonne PE correspond aux Points d'Energie qui peuvent être prélevés de la réserve et répartis sur les différents systèmes du vaisseau pour les booster en phase de combat spatial. Chaque point coché se rajoute au mod de base pour donner le mod de test, et se cumule au total des points d'énergie utilisés (@{PEV})
 
-Il n'est pas possible de dépasser le nombre de PE maximum (@{PEV_max}) qui est calculé en ajoutant le niveau du vaisseau, son mod de FOR de base, et d'éventuels bonus divers (à entrer sur l'onglet [[Configuration|Configuration]]).
+Il n'est pas possible de dépasser le nombre de PE maximum (@{PEV_max}) qui est calculé en ajoutant le niveau du vaisseau, son mod de FOR de base, et d'éventuels bonus divers (à entrer sur l'onglet [[Configuration|Configuration]]), auquel se retranche le nombre de PE perdus lorsque les écrans absorbent des DM ou suite à des incidents de tir.
 
 La case PE comporte un bouton permettant de lancer un jet de répartition d'énergie (%{jet_pe}) à la première phase d'un tour de combat spatial.
 
